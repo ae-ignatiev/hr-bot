@@ -25,7 +25,7 @@
   "dependencies": {
     "coffeescript": "^2.2.2",
     "excel4node": "^1.7.1",
-    "hubot": "3",
+    "hubot": "13",
     "hubot-memegeneration": "^3.0.0",
     "hubot-rocketchat": "rocketchat/hubot-rocketchat"
   },
